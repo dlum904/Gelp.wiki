@@ -29,3 +29,18 @@
 | `owner_id`        | integer  | not null, indexed foreign key|
 * `owner_id` references `users`
 * index on `owner_id`
+
+## `reviews`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `body`        | text      | not null                       |
+| `rating`      | integer   | not null                       |
+| `author_id`   | integer   | not null, foreign key, indexed |
+| `business_id` | integer   | not null, foreign key, indexed |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+* `author_id` references `users`
+* `business_id` references `business`
+* index on `author_id`
+* index on `business_id`
