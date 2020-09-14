@@ -1,4 +1,4 @@
-Gelp is a Yelp clone, which is a website that allows users to search for businesses around the world and submit reviews using a 1 to 5 star scoring system.  Business owners are also able to list their businesses allowing users more easily find and interact with the business.  FYI, I dont have a valid business address to test this out, so I'm basing this on youtube videos..
+Gelp is a Yelp clone, which is a website that allows users to search for businesses around the world and submit reviews using a 1 to 5 star scoring system.  Business owners are also able to list their businesses allowing users more easily find and interact with the business. 
 
 1. New account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, logout
