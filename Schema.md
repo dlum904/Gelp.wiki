@@ -44,7 +44,7 @@
 * `business_id` references `business`
 * index on `author_id`
 * index on `business_id`
-
+## `images`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -52,7 +52,7 @@
 | business_id | integer   | not null, indexed, foreign key |
 * `business_id` references `business`
 * index on `business_id`
-
+## `review_images`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
