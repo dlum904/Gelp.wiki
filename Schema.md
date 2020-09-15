@@ -44,3 +44,22 @@
 * `business_id` references `business`
 * index on `author_id`
 * index on `business_id`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| image_url   | string    | not null                       |
+| business_id | integer   | not null, indexed, foreign key |
+* `business_id` references `business`
+* index on `business_id`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| image_url   | string    | not null                       |
+| review_id   | integer   | not null, indexed, foreign key |
+| author_id   | integer   | not null, indexed, foreign key |
+* `review_id` references `reviews`
+* `author_id` references `users`
+* index on `review_id`
+* index on `author_id`
