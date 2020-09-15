@@ -12,7 +12,7 @@
 # images
 * `GET /api/businesses/:id/images` - returns a business' images
 * `GET /api/businesses/:id/images/:id` - returns a single business' image
-#reviews
+# reviews
 * `GET /api/businesses/:id/reviews` - returns all reviews for a business
 * `GET /api/businesses/:id/reviews/:id` - returns a single review for a business
 # review_images
