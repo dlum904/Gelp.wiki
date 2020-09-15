@@ -54,7 +54,7 @@
                 rating: 1,
                 authorId: 2,
                 businessId: 1,
-                reviewerImg: [1]
+                reviewerImgIds: [1]
             },
             2: {
                 id: 2,
@@ -62,7 +62,7 @@
                 rating: 5,
                 authorId: 1,
                 businessId: 2,
-                reviewerImg: [2]
+                reviewerImgIds: [2]
             }
         },
         images: {
