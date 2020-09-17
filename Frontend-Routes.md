@@ -17,8 +17,7 @@ The following routes, defined in `App`, will render components between NavBar an
 * `/businesses/:id`
     - `ReviewsIndex`
         - `ReviewsIndexItem`
-* `/businesses/new`
-    - `BusinessForm`
+
 * `/reviews/new`
     - `ReviewForm`
 * `/reviews/:reviewId`
