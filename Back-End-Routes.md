@@ -8,7 +8,6 @@
 * `DELETE /api/session` - logout
 # businesses
 * `GET /api/businesses` - returns businesses
-* `POST /api/businesses` - create a business
 * `GET /api/businesses/:id` - returns a single business page
 # images
 * `GET /api/businesses/:id/images` - returns a business' images
