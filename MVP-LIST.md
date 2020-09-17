@@ -7,8 +7,7 @@ Gelp is a Yelp clone, which is a website that allows users to search for busines
 * Users can use a demo login to try the site
 * User's cant use certain features without logging in (create reviews & create business)
 
-3. Business Page (3 days)
-* Logged in users can create a business and update their business information
+3. Business Page (2 days)
 * Logged in users can upload photos of their business
 * Any user, regardless if they're logged in or not, can view a business page
 * Displays basic information about the business including Name, address, reviews and avg rating
